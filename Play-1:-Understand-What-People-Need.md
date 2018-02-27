@@ -18,7 +18,53 @@ We documented our findings about our users in............ **an empathy map using
 
 **Share findings with the team and agency leadership**
 
-Representatives from the technical/development team conducted daily reviews with the.....IBM GBS RFI response team...., which acted in the agency leadership role for the purposes of creating this prototype.
+Representatives from the technical/development team conducted daily reviews with the...**IBM GBS RFI response team**...., which acted in the agency leadership role for the purposes of creating this prototype.
+
+**Create a prioritized list of tasks the user is trying to accomplish, also known as “user stories”**
+
+We created user stories using the Atlassian JIRA project tracking tool. **Have we documented it anywhere?**
+
+**As the digital service is being built, regularly test it with potential users to ensure it meets people’s needs**
+
+With the limited time we had, we ensured a constant, iterative testing for all the user interfaces once the code was up and running. This made sure that we were on the right track. 
+
+**Key Questions**
+
+**Who are your primary users**
+Employees of the State of California
+
+**What user needs will this service address?**
+Employees of the State of California
+
+**Why does the user want or need this service?**
+* Create KAs
+* Capture, archive and manage organizational knowledge for employees and programs
+* Security and access for users with permissions
+* History/Tracking information on edits, updates, and content creation including time stamp, specific change, and user
+
+**Which people will have the most difficulty with the service?**
+* Users with disabilities
+* Users who don’t know how to use internet
+
+**Which research methods were used?**
+* Interviews
+* Surveys
+
+**What were the key findings?**
+
+Lots of interest in capturing knowledge so that an organization knows what an organization knows.
+
+**How were the findings documented? Where can future team members access the documentation?**
+
+Confluence shared location.
+
+**How often are you testing with real people?**
+
+At the end of each sprint.
+
+
+
+
 
 
 
