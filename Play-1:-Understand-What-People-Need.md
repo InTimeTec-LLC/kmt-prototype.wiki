@@ -1,6 +1,6 @@
 # Checklist
 
-**Early in the project, spend time with current and prospective users of the service**
+* Early in the project, spend time with current and prospective users of the service**
 
 With the limited time duration for developing this prototype, we enlisted the Subject Matter Experts in the... **Social Services realm**... to act as current and prospective users. We ensured their involvement from Day 1 to help develop the use case and build user stories. 
 
@@ -12,9 +12,9 @@ To address these needs, we used InTimeTec SME's expertise and knowledge to defin
 
 We enlisted the Subject Matter Experts in the ...**Social Services realm**... to act as current and prospective users. We performed iterative testing with the SMEs acting as our users. 
 
-**Document the findings about user goals, needs, behaviors, and preferences**
+**Document the findings of user goals, needs, behaviors, and preferences**
 
-We documented our findings about our users in............ **an empathy map using the Mural Tool**
+We documented our findings of our users in............ **an empathy map using the Mural Tool**
 
 **Share findings with the team and agency leadership**
 
@@ -30,17 +30,21 @@ With the limited time we had, we ensured a constant, iterative testing for all t
 
 # Key Questions
 
-**Who are your primary users**
+**Who are your primary users?**
+
 Employees of the State of California
 
 **What user needs will this service address?**
-Employees of the State of California
+
+Knowledge retention and sharing
 
 **Why does the user want or need this service?**
 * Create KAs
-* Capture, archive and manage organizational knowledge for employees and programs
+* Capture, archive, and manage organizational knowledge for employees and programs
 * Security and access for users with permissions
 * History/Tracking information on edits, updates, and content creation including time stamp, specific change, and user
+* Pattern & behavior recognition
+* Feedback on knowledge articles
 
 **Which people will have the most difficulty with the service?**
 * Users with disabilities
