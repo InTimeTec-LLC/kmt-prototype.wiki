@@ -1,4 +1,4 @@
-**Checklist**
+# Checklist
 
 **Early in the project, spend time with current and prospective users of the service**
 
@@ -28,7 +28,7 @@ We created user stories using the Atlassian JIRA project tracking tool. **Have w
 
 With the limited time we had, we ensured a constant, iterative testing for all the user interfaces once the code was up and running. This made sure that we were on the right track. 
 
-**Key Questions**
+# Key Questions
 
 **Who are your primary users**
 Employees of the State of California
