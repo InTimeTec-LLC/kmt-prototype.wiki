@@ -7,17 +7,17 @@
 
 # Key Questions
 
-1. What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?
+**1. What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?**
    * Peer-to-peer or assigned teacher/mentor’s word of mouth knowledge sharing 
 
-2. Where are user pain points in the current way people accomplish the task?
+**2. Where are user pain points in the current way people accomplish the task?**
    * People don’t know what each other knows
    * People’s brains are not “searchable” and only retain some but not all information.
 
-3. Where does this specific project fit into the larger way people currently obtain the service being offered?
+**3. Where does this specific project fit into the larger way people currently obtain the service being offered?**
    * Integrated with HR system. When you search for someone in your organization, it highlights what this person knows and articles that he or she has contributed to in the knowledgebase.
 
-4. What metrics will best indicate how well the service is working for its users?
+**4. What metrics will best indicate how well the service is working for its users?**
    * Feedback module
    * Logins
    * Created KAs
