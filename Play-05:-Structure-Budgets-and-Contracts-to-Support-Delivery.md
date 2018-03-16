@@ -1,7 +1,7 @@
 To improve our chances of success when contracting out development work, we need to work with experienced budgeting and contracting officers. In cases where we use third parties to help build a service, a well-defined contract can facilitate good development practices like conducting a research and prototyping phase, refining product requirements as the service are built, evaluating open source alternatives, ensuring frequent delivery milestones, and allowing the flexibility to purchase cloud computing resources.
 (We need to document how we addressed the things mentioned above)
 
-**Checklist**
+# Checklist
 
 * Budget includes research, discovery, and prototyping activities 
 * Contract is structured to request frequent deliverables, not multi-month milestones  
