@@ -30,15 +30,13 @@ With the limited time we had, we ensured a constant, iterative testing for all t
 
 # Key Questions
 
-**Who are your primary users?**
+**1. Who are your primary users?**
+* Employees of the State of California
 
-Employees of the State of California
+**2. What user needs will this service address?**
+* Knowledge retention and sharing
 
-**What user needs will this service address?**
-
-Knowledge retention and sharing
-
-**Why does the user want or need this service?**
+**3. Why does the user want or need this service?**
 * Create knowledge articles.
 * Capture, archive, and manage organizational knowledge for employees and programs.
 * Security and access for users with permissions.
@@ -46,30 +44,19 @@ Knowledge retention and sharing
 * Pattern & behavior recognition
 * Feedback on knowledge articles
 
-**Which people will have the most difficulty with the service?**
+**4. Which people will have the most difficulty with the service?**
 * Users with disabilities
 * Users who don’t know how to use the internet
 
-**Which research methods were used?**
+**5. Which research methods were used?**
 * Interviews
 * Surveys
 
-**What were the key findings?**
+**6. What were the key findings?**
+* Lots of interest in capturing knowledge so that an organization knows what employees know.
 
-Lots of interest in capturing knowledge so that an organization knows what employees know.
+**7. How were the findings documented? Where can future team members access the documentation?**
+*We documented our findings on a Confluence shared location.
 
-**How were the findings documented? Where can future team members access the documentation?**
-
-We documented our findings on a Confluence shared location.
-
-**How often are you testing with real people?**
-
-At the end of each sprint.
-
-
-
-
-
-
-
-
+**8. How often are you testing with real people?**
+*At the end of each sprint.
