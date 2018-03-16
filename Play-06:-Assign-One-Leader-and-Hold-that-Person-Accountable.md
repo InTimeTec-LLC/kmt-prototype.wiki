@@ -10,7 +10,7 @@ There must be a single product owner who has the authority and responsibility to
 
 # Key Questions
 **1. Who is the product owner?**
-* Anthony Chen is Product Owner and he is working with employees of State of CA to collect the requirement for this prototype. 
+* Anthony Chen, VP Business Strategy & Development, Intimetec, is Product Owner and he is working with employees of State of CA to collect the requirement for this prototype. 
   
 **2. What organizational changes have been made to ensure the product owner has sufficient authority over and support for the project?**  
 * He has full authority to take the decisions required to support the project delivery.
