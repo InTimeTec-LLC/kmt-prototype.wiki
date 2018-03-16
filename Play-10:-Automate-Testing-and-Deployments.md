@@ -2,11 +2,9 @@ Today, developers write automated scripts that can verify thousands of scenarios
 
 # Checklist 
 
-* Create automated tests that verify all user-facing functionality 
 * Create unit and integration tests to verify modules and components 
-* Run tests automatically as part of the build process 
+* Run unit tests automatically as part of the build process 
 * Perform deployments automatically with deployment scripts, continuous delivery services, or similar techniques 
-* Conduct load and performance tests at regular intervals, including before public launch
 
 # Key Questions 
 
