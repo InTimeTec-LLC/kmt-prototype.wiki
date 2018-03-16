@@ -3,10 +3,10 @@ The technology decisions we make need to enable development teams to work effici
 
 # Checklist 
 
-* Choose software frameworks that are commonly used by private-sector companies creating similar services  
-* Whenever possible, ensure that software can be deployed on a variety of commodity hardware types  
-* Ensure that each project has clear, understandable instructions for setting up a local development environment, and that team members can be quickly added or removed from projects  
-* Consider open source software solutions at every layer of the stack 
+* Choose software frameworks that are commonly used by private-sector companies creating similar services.  
+* Whenever possible, ensure that software can be deployed on a variety of commodity hardware types.  
+* Ensure that each project has clear, understandable instructions for setting up a local development environment, and that team members can be quickly added or removed from projects.  
+* Consider open source software solutions at every layer of the stack.
 
 # Key Questions  
 
