@@ -31,8 +31,8 @@ The application is a mobile-first web app that includes a consistent visual lang
   * Capture, archive and manage organizational knowledge for employees and programs
 2. Is the language as plain and universal as possible? 
 Yes, the language considers the use of responsive icons that are more user-friendly. 
-3. What languages is your service offered in? 
-English and Spanish 
+3. What languages is your service offered in?
+Primary language is English.
 4. If a user needs help while using the service, how do they go about getting it?
   * Level 0: On-line doc, tutorials, FAQs, and self-help knowledge base.
   * Level 1: Live chat, e-mail, and phone.
