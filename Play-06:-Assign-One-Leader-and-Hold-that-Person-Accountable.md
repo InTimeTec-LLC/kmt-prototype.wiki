@@ -9,11 +9,11 @@ There must be a single product owner who has the authority and responsibility to
 * The product owner has a strong relationship with the contracting officer.
 
 # Key Questions
-1. Who is the product owner?
+**1. Who is the product owner?**
 * Anthony Chen is Product Owner and he is working with employees of State of CA to collect the requirement for this prototype. 
   
-2. What organizational changes have been made to ensure the product owner has sufficient authority over and support for the project?  
+**2. What organizational changes have been made to ensure the product owner has sufficient authority over and support for the project?**  
 * He has full authority to take the decisions required to support the project delivery.
 
-3. What does it take for the product owner to add or remove a feature from the service?
+**3. What does it take for the product owner to add or remove a feature from the service?**
 * He is sole responsible to decide the features to be implemented in Sprint and in MVP.
