@@ -13,12 +13,16 @@ When we collaborate in the open and publish our data publicly, we can improve Go
 
 # Key Questions 
 1. How are you collecting user feedback for bugs and issues? 
-We have collected user feedback with the process of interview and through presenting Demo. We are capturing user feedback as Change requests or defects in JIRA (Project task/defect tracking tool)
+   We have collected user feedback with the process of interview and through presenting Demo. We are capturing user feedback as Change requests or defects in JIRA (Project task/defect tracking tool)
+
 2. If there is an API, what capabilities does it provide? Who uses it? How is it documented? 
-There is no API built to collect user feedback.
+   There is no API built to collect user feedback.
+
 3. If the codebase has not been released under an open source license, explain why.
-It is released on GitHub as public Repository. Accessible by all.
+   It is released on GitHub as public Repository. Accessible by all.
+
 4. What components are made available to the public as open source? 
-Complete web application including all components is available to the public as open source.
+   Complete web application including all components is available to the public as open source.
+
 5. What datasets are made available to the public?
-The application doesn't have any default dataset. Data can be created by users registered to the application and can be available to only registered users based on restriction level chosen while creating the data.
+   The application doesn't have any default dataset. Data can be created by users registered to the application and can be available to only registered users based on restriction level chosen while creating the data.
