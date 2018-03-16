@@ -56,7 +56,7 @@ With the limited time we had, we ensured a constant, iterative testing for all t
 * Lots of interest in capturing knowledge so that an organization knows what employees know.
 
 **7. How were the findings documented? Where can future team members access the documentation?**
-*We documented our findings on a Confluence shared location.
+* We documented our findings on a Confluence shared location.
 
 **8. How often are you testing with real people?**
-*At the end of each sprint.
+* At the end of each sprint.
