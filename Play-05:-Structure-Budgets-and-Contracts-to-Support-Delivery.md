@@ -14,14 +14,16 @@ To improve our chances of success when contracting out development work, we need
 * Contract includes a transition of services period and transition-out plan
 
 # Key Questions
-1. What is the scope of the project? What are the key deliverable?
-* Build prototype for Knowledge base system. The key deliverable of this prototype are: 
-** Accessing knowledge base with search parameters 
-** Creation, Modification, Deletion and accessing knowledge articles
-** Providing summary on activities on user dashboard
-** Creation, Modification, Deactivation and activation of Users
-** Accessing and modification of user profile
-** Basic help for user or admin with the help of user/admin manual
+**1. What is the scope of the project? What are the key deliverable?**
+* Build a prototype for Knowledgebase system. 
+
+The key deliverable of this prototype are: 
+* Accessing knowledge base with search parameters 
+* Creation, Modification, Deletion and accessing knowledge articles
+* Providing a summary of activities on the user dashboard
+* Creation, Modification, Deactivation, and activation of Users
+* Accessing and modification of the user profile
+* Basic help for user or admin with the help of user/admin manual
  
-2. What are the milestones? How frequent are they?
+**2. What are the milestones? How frequent are they?**
 * Every Sprint has been considered as a milestone for the development of this prototype. Milestones were achieved at every 3 days.
