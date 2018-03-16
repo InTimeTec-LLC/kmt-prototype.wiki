@@ -30,11 +30,18 @@ We used a team coding approach so that code reviews happened as a natural activi
 # Key Questions 
 
 1. How long did it take to ship the MVP? If it hasn’t shipped yet, when will it?  How long does it take for a production deployment? 
+* 
 2. How many days or weeks are in each iteration/sprint?  
+* We implemented a 3 days sprint.
 3. Which version control system is being used?  
+* We used GitHub (git) for version control.
 4. How are bugs tracked and tickets issued? What tool is used?  
+* We have used Jira for logging and tracking bugs.
 5. How is the feature backlog managed? What tool is used?  
+* Feature backlog was managed by the Scrum Master and Product Owner on regular basis using Jira.
 6. How often do you review and reprioritize the feature and bug backlog? 
+* It was done before starting of every sprint.
 7. How do you collect user feedback during development? How is that feedback used to improve the service?  
+* 
 8. At each stage of usability testing, which gaps were identified in addressing user needs?
-9. The above questions apply more to a production environment than a prototype and so are not addressed in the response. (Says the IBM Wiki)
+* 
