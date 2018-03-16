@@ -10,14 +10,15 @@ The technology decisions we make need to enable development teams to work effici
 
 # Key Questions  
 
-1. What is your development stack and why did you choose it?
-* We have chosen the following technology stack for development of application, as these are open source technologies and popular.
-Front End: Angular JS, Jasmine with Karma, 
-Back End/API Server: Spring, Hibernate, MongoDB, JUnit
-Infrastructure: Jenkins, Docker, Shell script
+**1. What is your development stack and why did you choose it?**
 
-2. Which databases are you using and why did you choose them?
+We have chosen the following technology stack for development of application, as these are open source technologies and popular.
+* Front End: Angular JS, Jasmine with Karma 
+* Back End/API Server: Spring, Hibernate, MongoDB, JUnit
+* Infrastructure: Jenkins, Docker, Shell script
+
+**2. Which databases are you using and why did you choose them?**
 * We have chose to use MongoDB as its a new and not a relational DB. For large set of knowledge articles it will be faster to search and retrieve the data with MongoDB.
 
-3. How long does it take for a new team member to start developing?
+**3. How long does it take for a new team member to start developing?**
 * If a new team member is well versed with the technology stack chosen for development. He/she will be able to ramp up in less than a day. 
