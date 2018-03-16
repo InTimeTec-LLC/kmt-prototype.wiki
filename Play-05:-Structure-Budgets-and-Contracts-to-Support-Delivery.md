@@ -14,6 +14,14 @@ To improve our chances of success when contracting out development work, we need
 * Contract includes a transition of services period and transition-out plan
 
 # Key Questions
-1. What is the scope of the project? What are the key deliverables? 
-2. What are the milestones? How frequent are they? 
-3. What are the performance metrics defined in the contract (e.g., response time, system uptime, the time period to address priority issues)?
+1. What is the scope of the project? What are the key deliverable?
+* Build prototype for Knowledge base system. The key deliverable of this prototype are: 
+** Accessing knowledge base with search parameters 
+** Creation, Modification, Deletion and accessing knowledge articles
+** Providing summary on activities on user dashboard
+** Creation, Modification, Deactivation and activation of Users
+** Accessing and modification of user profile
+** Basic help for user or admin with the help of user/admin manual
+ 
+2. What are the milestones? How frequent are they?
+* Every Sprint has been considered as a milestone for the development of this prototype. Milestones were achieved at every 3 days.
