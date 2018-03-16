@@ -30,7 +30,7 @@ We used a team coding approach so that code reviews happened as a natural activi
 # Key Questions 
 
 1. How long did it take to ship the MVP? If it hasn’t shipped yet, when will it?  How long does it take for a production deployment? 
-* 
+* The prototype MVP is done in 3 weeks time-frame. We are using automated deployment script for continuous integration and continuous deployment. The entire process of deployment takes less than 5 minutes.
 2. How many days or weeks are in each iteration/sprint?  
 * We implemented a 3 days sprint.
 3. Which version control system is being used?  
@@ -42,6 +42,4 @@ We used a team coding approach so that code reviews happened as a natural activi
 6. How often do you review and reprioritize the feature and bug backlog? 
 * It was done before starting of every sprint.
 7. How do you collect user feedback during development? How is that feedback used to improve the service?  
-* 
-8. At each stage of usability testing, which gaps were identified in addressing user needs?
-* 
+* We do follow Agile methodology for development and collect the requirements from users during backlog grooming before starting the Sprint and feedback on developed application using Sprint Demo at the time of Sprint completion. Provided feedback been prioritized for next sprint.
