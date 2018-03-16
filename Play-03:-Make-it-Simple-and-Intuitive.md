@@ -28,22 +28,21 @@ The language is consistent throughout the application and user-friendly icons ut
 The application is a mobile-first web app that includes a consistent visual language across platforms.
 
 # Key Questions
-1. What primary tasks are the user trying to accomplish?
+**1. What primary tasks are the user trying to accomplish?**
   * Create KAs
   * Capture, archive and manage organizational knowledge for employees and programs
-2. Is the language as plain and universal as possible? 
 
-   Yes, the language considers the use of responsive icons that are more user-friendly. 
+**2. Is the language as plain and universal as possible?**
+   * Yes, the language considers the use of responsive icons that are more user-friendly. 
 
-3. What languages is your service offered in?
+**3. What languages is your service offered in?**
+  *  Primary language is English.
 
-   Primary language is English.
-
-4. If a user needs help while using the service, how do they go about getting it?
+**4. If a user needs help while using the service, how do they go about getting it?**
   * Level 0: On-line doc, tutorials, FAQs, and self-help knowledge base.
   * Level 1: Live chat, e-mail, and phone.
-5. How does the service’s design visually relate to other government services?
 
-Match the same look-n-feel
+**5. How does the service’s design visually relate to other government services?**
+* Match the same look-n-feel
 
 A predominantly blue and white palette was used to match both government services as well as the Google Material style guide.
