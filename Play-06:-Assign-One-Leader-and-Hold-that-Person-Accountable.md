@@ -2,11 +2,11 @@ There must be a single product owner who has the authority and responsibility to
 (We need to document how we addressed the things mentioned above)
 
 # Checklist
-* A product owner has been identified  
-* All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details  
-* The product owner has a product management background with technical experience to assess alternatives and weigh tradeoffs  
-* The product owner has a work plan that includes budget estimates and identifies funding sources  
-* The product owner has a strong relationship with the contracting officer
+* A product owner has been identified.  
+* All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details.  
+* The product owner has a product management background with technical experience to assess alternatives and weigh tradeoffs.  
+* The product owner has a work plan that includes budget estimates and identifies funding sources.  
+* The product owner has a strong relationship with the contracting officer.
 
 # Key Questions
 1. Who is the product owner?
