@@ -5,7 +5,6 @@ Our digital services have to protect sensitive information and keep systems secu
 * Determine, in consultation with a records officer, what data is collected and why, how it is used or shared, how it is stored and secured, and how long it is kept.
 * Determine, in consultation with a privacy specialist, whether and how users are notified about how personal information is collected and used, including whether a privacy policy is needed and where it should appear, and how users will be notified in the event of a security breach. 
 * Consider whether the user should be able to access, delete, or remove their information from the service. 
-* “Pre-certify” the hosting infrastructure used for the project using FedRAMP.
 * Use deployment scripts to ensure the configuration of production environment remains consistent and controllable.
 
 # Key Questions 
