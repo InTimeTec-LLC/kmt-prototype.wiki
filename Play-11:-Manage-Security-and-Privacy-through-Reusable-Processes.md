@@ -8,22 +8,17 @@ Our digital services have to protect sensitive information and keep systems secu
 * Use deployment scripts to ensure the configuration of production environment remains consistent and controllable.
 
 # Key Questions 
-1. Does the service collect personal information from the user? How is the user notified of this collection? Does it collect more information than necessary? Could the data be used in ways an average user wouldn’t expect? 
+**1. Does the service collect personal information from the user? How is the user notified of this collection? Does it collect more information than necessary? Could the data be used in ways an average user wouldn’t expect?** 
+* Service collects very basic information from a user (Name, email) and no personal information which can't be used in ways a user can't expect.
 
-   Service collects very basic information from a user (Name, email) and no personal information which can't be used in ways a user can't expect.
+**2. How does a user access, correct, delete, or remove personal information?** 
+* A user can log in to the application and can navigate to "My profile" section to access or edit the information. Personal information like name and email is required for application and can't be removed, User needs to reach out to application Admin for removal of his/her account. 
 
-2. How does a user access, correct, delete, or remove personal information? 
+**3. Will any of the personal information stored in the system be shared with other services, people, or partners?**
+* No. Only the Admin of application can access the information (name and email) of any other user. User information will not be shared with any other service or partners.
 
-   A user can log in to the application and can navigate to "My profile" section to access or edit the information. Personal information like name and email is required for application and can't be removed, User needs to reach out to application Admin for removal of his/her account. 
+**4. How and how often is the service tested for security vulnerabilities?** 
+* Not Implemented.
 
-3. Will any of the personal information stored in the system be shared with other services, people, or partners?
-
-   No. Only the Admin of application can access the information (name and email) of any other user. User information will not be shared with any other service or partners.
-
-4. How and how often is the service tested for security vulnerabilities? 
-
-   Not Implemented.
-
-5. How can someone from the public report a security issue?
-
-   Someone from the public can contact application Administrator through an email message.
+**5. How can someone from the public report a security issue?**
+* Someone from the public can contact application Administrator through an email message.
