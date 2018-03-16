@@ -3,11 +3,11 @@ We need talented people working in government who have experience creating moder
 
 # Checklist
 
-* Member(s) of the team have experience in building popular and high-traffic digital services.
+* Member(s) of the team has experience in building popular and high-traffic digital services.
+We have highly experienced team members who have worked on various popular applications which can serve for high-traffic digital services.
+
 * Member(s) of the team have experience designing mobile and web applications.
-* Member(s) of the team have experience using automated testing frameworks.
+We have experienced web developers with a background of user-centric designs have been brought together to build this application.
+
 * Member(s) of the team have experience with modern development and operations (DevOps) techniques like continuous integration and continuous deployment.  
-* Member(s) of the team have experience securing digital services. 
-* A Federal contracting officer is on the internal team if a third party will be used for development work.
-* A Federal budget officer is on the internal team or is a partner.
-* The appropriate privacy, civil liberties, and/or legal advisor for the department or agency is a partner.
+We have highly qualified and certified DevOps engineers who are well-versed with modern technologies used for continuous integration and continuous deployment.
