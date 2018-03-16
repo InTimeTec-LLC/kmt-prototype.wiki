@@ -1,11 +1,7 @@
 Using a government service shouldn’t be stressful, confusing, or daunting. 
 
 # Checklist
-* Use a simple and flexible design style guide for the service. Use the U.S. Web Design Standards as a default.
-
-We used Google Materials to guide the visual language and style of the app. For more information see:
-* Google Design
-* Google Material
+Use a simple and flexible design style guide for the service. Use the U.S. Web Design Standards as a default.
 
 **Use the design style guide consistently for related digital services** 
 
