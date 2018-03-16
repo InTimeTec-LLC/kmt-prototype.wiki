@@ -2,7 +2,8 @@ We should use an incremental, fast-paced style of software development to reduce
 
 (We need to document how we addressed the things mentioned above)
 
-**Checklist**
+# Checklist
+
 * Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed We built the MVP for this prototype in approximately 3 weeks.
 * Run usability tests frequently to see how well the service works and identify improvements that should be made.
 
